@@ -1,0 +1,38 @@
+Day 02 – Palindrome Number
+
+LeetCode Problem: #9
+
+Topic: Mathematics
+
+Language: Java
+
+Difficulty: Easy
+
+Problem
+
+Given an integer x, determine whether it reads the same forward and backward.
+
+Approach: Reverse the Number
+
+1. Store the original number.
+2. Reverse the digits of the number.
+3. Compare the reversed number with the original number.
+4. If both are equal, it is a palindrome.
+
+Example
+
+Input: 121
+
+Output: Palindrome
+
+Time Complexity
+
+O(log n)
+
+Space Complexity
+
+O(1)
+
+Status
+
+Completed
