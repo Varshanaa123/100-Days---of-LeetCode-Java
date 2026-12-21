@@ -1,21 +1,16 @@
-Day 02- Palindrome Number 
-public class PalindromeNumber {
-    public static void main(String[] args) {
-
-        int num = 121;
-        int original = num;
-        int reverse = 0;
-
-        while (num > 0) {
-            int digit = num % 10;
-            reverse = reverse * 10 + digit;
-            num = num / 10;
+class Solution {
+    public boolean isPalindrome(int x) {
+        if (x < 0 || (x % 10 == 0 && x != 0)) {
+            return false;
         }
 
-        if (original == reverse) {
-            System.out.println("Palindrome");
-        } else {
-            System.out.println("Not Palindrome");
+        int reversedHalf = 0;
+        while (x > reversedHalf) {
+            reversedHalf = reversedHalf * 10 + x % 10;
+            x /= 10;
         }
+
+        return x == reversedHalf || x == reversedHalf / 10;
     }
 }
+
